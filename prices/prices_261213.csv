@@ -951,7 +951,7 @@ date,isbn,retailer,title,price,url
 261213,9781799507932,Barnes & Noble,JLA Book Three,39.99,https://www.barnesandnoble.com/w/jla-book-three-grant-morrison/1147933932
 261213,9781799508007,Barnes & Noble,Green Arrow By Jeff Lemire and Andrea Sorrentino: The Deluxe Edition (New Edition),49.99,https://www.barnesandnoble.com/w/green-arrow-by-jeff-lemire-and-andrea-sorrentino-jeff-lemire/1148118301
 261213,9781799508038,Barnes & Noble,Batman: Urban Legends Omnibus Vol. 1,100.0,https://www.barnesandnoble.com/w/batman-chip-zdarsky/1148118335
-261213,9781799508045,Barnes & Noble,,,
+261213,9781799508045,Barnes & Noble,Zatanna by Paul Dini Omnibus,100.0,https://www.barnesandnoble.com/w/zatanna-by-paul-dini-omnibus-paul-dini/1148002875
 261213,9781799508076,Barnes & Noble,Gotham Central: DC Compact Comics Edition,9.99,https://www.barnesandnoble.com/w/gotham-central-ed-brubaker/1148079608
 261213,9781799508083,Barnes & Noble,Green Arrow: Year One: DC Compact Comics Edition,9.99,https://www.barnesandnoble.com/w/green-arrow-andy-diggle/1148002786
 261213,9781799508113,Barnes & Noble,DC Finest: Wonder Woman: Dawn Before Darkness,39.99,https://www.barnesandnoble.com/w/dc-finest-gail-simone/1148039804
@@ -1007,16 +1007,16 @@ date,isbn,retailer,title,price,url
 261213,9798892155625,Barnes & Noble,Something is Killing the Children Omnibus Vol. 1,49.99,https://www.barnesandnoble.com/w/something-is-killing-the-children-omnibus-vol-1-james-tynion-iv/1146878947
 261213,9798892156387,Barnes & Noble,BRZRKR Book One,39.99,https://www.barnesandnoble.com/w/brzrkr-book-one-keanu-reeves/1146878950
 261213,9798892158763,Barnes & Noble,Something is Killing the Children Omnibus Vol. 2,49.99,https://www.barnesandnoble.com/w/something-is-killing-the-children-omnibus-vol-2-james-tynion-iv/1148819944
-261213,9780062964083,Amazon,Infinitum: An Afrofuturist Tale – A Powerful Graphic Novel of an Immortal King Confronting Racism Across Time and Space,13.99,https://www.amazon.com/Infinitum-Afrofuturist-Tale-Tim-Fielder-ebook/dp/B089SYH99M/ref=sr_1_1
-261213,9780394747231,Amazon,Maus I: A Survivor's Tale: My Father Bleeds History,16.35,https://www.amazon.com/Maus-Survivors-Father-Bleeds-History/dp/0394747232/ref=sr_1_1
-261213,9780785108559,Amazon,Captain Britain TPB,,
-261213,9780785120124,Amazon,Incredible Hulk: Planet Hulk,27.82,https://www.amazon.com/Incredible-Hulk-Planet-Greg-Pak/dp/0785120122/ref=sr_1_1
-261213,9780785120469,Amazon,Silver Surfer: Rebirth of Thanos,12.99,https://www.amazon.com/Silver-Surfer-Rebirth-Jim-Starlin-ebook/dp/B00DOZOOPA/ref=sr_1_1
-261213,9780785121794,Amazon,Civil War,24.99,https://www.amazon.com/Civil-War-Mark-Millar/dp/078512179X/ref=sr_1_1
-261213,9780785134503,Amazon,,,
-261213,9780785134794,Amazon,,,
-261213,9780785137245,Amazon,,,
-261213,9780785142867,Amazon,,,
+261213,9780062964083,Amazon,,,
+261213,9780394747231,Amazon,,,
+261213,9780785108559,Amazon,,,
+261213,9780785120124,Amazon,,,
+261213,9780785120469,Amazon,Silver Surfer: Rebirth of Thanos (Fantastic Four),12.99,https://www.amazon.com/Silver-Surfer-Rebirth-Thanos-Fantastic/dp/0785120467/ref=sr_1_1
+261213,9780785121794,Amazon,,,
+261213,9780785134503,Amazon,Spider-Man: Kraven's Last Hunt,13.97,https://www.amazon.com/Spider-Man-Kravens-J-M-DeMatteis/dp/0785134506/ref=sr_1_1
+261213,9780785134794,Amazon,Daredevil: The Man Without Fear,17.31,https://www.amazon.com/Daredevil-Without-Fear-Frank-Miller/dp/0785134794/ref=sr_1_1
+261213,9780785137245,Amazon,Wolverine By Claremont & Miller (Wolverine (1982)),0.0,https://www.amazon.com/Wolverine-Claremont-Miller-Chris-ebook/dp/B00AAJR41O/ref=sr_1_1
+261213,9780785142867,Amazon,Marvels,,
 261213,9780785154624,Amazon,Miracleman 1: A Dream of Flying,10.99,https://www.amazon.com/Miracleman-Book-1-Dream-Flying/dp/0785154620/ref=sr_1_1
 261213,9780785157267,Amazon,"Marvel Graphic Novel #5: X-Men: God Loves, Man Kills (Marvel Graphic Novel (1982))",3.99,https://www.amazon.com/Marvel-Graphic-Novel-X-Men-Loves-ebook/dp/B00GDHWB7Y/ref=sr_1_1
 261213,9780785167273,Amazon,Spider-Man: Death of the Stacys (Amazing Spider-Man (1963-1998)),12.99,https://www.amazon.com/Spider-Man-Death-Stacys-Amazing-1963-1998-ebook/dp/B00PSN1O86/ref=sr_1_1
@@ -1032,7 +1032,7 @@ date,isbn,retailer,title,price,url
 261213,9780785194736,Amazon,Ultimate Invasion,17.67,https://www.amazon.com/ULTIMATE-INVASION-Jonathan-Hickman/dp/0785194738/ref=sr_1_1
 261213,9780785198956,Amazon,Secret Wars,30.08,https://www.amazon.com/Secret-Wars-Jonathan-Hickman/dp/0785198954/ref=sr_1_1
 261213,9780785199618,Amazon,Spider-Man: Miles Morales Vol. 1,15.99,https://www.amazon.com/Spider-Man-Miles-Morales-Vol-1/dp/0785199616/ref=sr_1_1
-261213,9781302377045,Amazon,Daredevil by Frank Miller and Klaus Janson Vol. 1 (Daredevil (1964-1998)),0.0,https://www.amazon.com/Daredevil-Frank-Miller-Janson-1964-1998-ebook/dp/B00PSN1DOQ/ref=sr_1_1
+261213,9781302377045,Amazon,DAREDEVIL BY FRANK MILLER & KLAUS JANSON VOL. 1,0.0,https://www.amazon.com/DAREDEVIL-FRANK-MILLER-KLAUS-JANSON/dp/0785134735/ref=sr_1_1
 261213,9781302402228,Amazon,Ms. Marvel Vol. 1: No Normal (Ms. Marvel Graphic Novels),9.07,https://www.amazon.com/Ms-Marvel-Vol-No-Normal/dp/078519021X/ref=sr_1_1
 261213,9781302480998,Amazon,Venom by Rick Remender 1: The Complete Collection,0.0,https://www.amazon.com/Venom-Rick-Remender-Complete-Collection/dp/0785193529/ref=sr_1_1
 261213,9781302488673,Amazon,The Ultimates Omniversal 1: Start With the Impossible,0.0,https://www.amazon.com/Ultimates-Omniversal-Vol-Start-Impossible/dp/0785196706/ref=sr_1_1
@@ -1054,34 +1054,34 @@ date,isbn,retailer,title,price,url
 261213,9781302914981,Amazon,Daredevil By Chip Zdarsky Vol. 1: Know Fear,15.99,https://www.amazon.com/Daredevil-Chip-Zdarsky-Vol-Know/dp/1302914987/ref=sr_1_1
 261213,9781302914998,Amazon,"Daredevil By Chip Zdarsky Vol. 2: No Devils, Only God",15.99,https://www.amazon.com/Daredevil-Chip-Zdarsky-Vol-Devils/dp/1302914995/ref=sr_1_1
 261213,9781302915469,Amazon,She-Hulk by Soule & Pulido: The Complete Collection (She-Hulk (2014-2015) Book 1),6.99,https://www.amazon.com/She-Hulk-Soule-Pulido-Collection-2014-2015-ebook/dp/B07JHNWGF2/ref=sr_1_1
-261213,9781302915704,Amazon,House Of X/Powers Of X,41.54,https://www.amazon.com/House-X-Powers-Pepe-Larraz/dp/1302915711/ref=sr_1_1
+261213,9781302915704,Amazon,House Of X/Powers Of X,41.08,https://www.amazon.com/House-X-Powers-Pepe-Larraz/dp/1302915711/ref=sr_1_1
 261213,9781302917333,Amazon,Spider-Man: Life Story,21.18,https://www.amazon.com/Spider-Man-Life-Story-Chip-Zdarsky/dp/1302917331/ref=sr_1_1
 261213,9781302923730,Amazon,Spider-Man By Todd Mcfarlane: The Complete Collection,39.99,https://www.amazon.com/Spider-Man-Todd-Mcfarlane-Complete-Collection/dp/1302923730/ref=sr_1_1
-261213,9781302931872,Amazon,Ultimate Spider-Man Omnibus Vol. 1 [New Printing],112.29,https://www.amazon.com/Ultimate-Spider-Man-Omnibus-Vol-1/dp/1302931873/ref=sr_1_1
+261213,9781302931872,Amazon,Ultimate Spider-Man Omnibus Vol. 1 [New Printing],39.99,https://www.amazon.com/Ultimate-Spider-Man-Omnibus-Vol-1/dp/1302931873/ref=sr_1_1
 261213,9781302933630,Amazon,Moon Knight By Lemire & Smallwood: The Complete Collection,32.13,https://www.amazon.com/Moon-Knight-Lemire-Smallwood-Collection/dp/1302933639/ref=sr_1_1
 261213,9781302944285,Amazon,X-Men Red by Al Ewing Vol. 1 (X-Men: Red (2022-2023)),0.0,https://www.amazon.com/X-Men-Red-Ewing-Vol-2022-2023-ebook/dp/B0B9RRGXF2/ref=sr_1_1
 261213,9781302945633,Amazon,The Amazing Spider-Man Omnibus Vol. 1 (Amazing Spider-Man (1963-1998)),39.99,https://www.amazon.com/Amazing-Spider-Man-Omnibus-Vol-1963-1998-ebook/dp/B09V8BS2KF/ref=sr_1_1
 261213,9781302945947,Amazon,Daredevil Epic Collection: It Comes With The Claws,24.99,https://www.amazon.com/Daredevil-Epic-Collection-Comes-Claws/dp/1302945947/ref=sr_1_1
 261213,9781302947729,Amazon,Daredevil By Saladin Ahmed Vol. 1: Hell Breaks Loose,0.0,https://www.amazon.com/Daredevil-Saladin-Ahmed-Vol-Breaks/dp/1302947729/ref=sr_1_1
-261213,9781302950330,Amazon,Amazing Spider-Man Epic Collection: Kraven's Last Hunt [New Printing],32.89,https://www.amazon.com/Amazing-Spider-Man-Epic-Collection-Printing/dp/1302950339/ref=sr_1_1
-261213,9781302950507,Amazon,X-Men Epic Collection: The Fate Of The Phoenix [New Printing],42.21,https://www.amazon.com/X-Men-Epic-Collection-Phoenix-Printing/dp/1302950509/ref=sr_1_1
-261213,9781302952747,Amazon,Civil War II [New Printing],34.15,https://www.amazon.com/CIVIL-WAR-NEW-PRINTING-Civil/dp/1302952749/ref=sr_1_1
+261213,9781302950330,Amazon,Amazing Spider-Man Epic Collection: Kraven's Last Hunt [New Printing],33.76,https://www.amazon.com/Amazing-Spider-Man-Epic-Collection-Printing/dp/1302950339/ref=sr_1_1
+261213,9781302950507,Amazon,X-Men Epic Collection: The Fate Of The Phoenix [New Printing],44.34,https://www.amazon.com/X-Men-Epic-Collection-Phoenix-Printing/dp/1302950509/ref=sr_1_1
+261213,9781302952747,Amazon,Civil War II [New Printing],0.0,https://www.amazon.com/CIVIL-WAR-NEW-PRINTING-Civil/dp/1302952749/ref=sr_1_1
 261213,9781302954161,Amazon,Incredible Hulk Vol. 1: Age Of Monsters,18.63,https://www.amazon.com/Incredible-Hulk-Vol-Age-Monsters/dp/1302954164/ref=sr_1_1
 261213,9781302955236,Amazon,Avengers Epic Collection: The Evil Reborn,27.55,https://www.amazon.com/Avengers-Epic-Collection-Evil-Reborn/dp/1302955233/ref=sr_1_1
 261213,9781302955595,Amazon,"X-Men Epic Collection: God Loves, Man Kills",44.99,https://www.amazon.com/X-Men-Epic-Collection-Loves-Kills/dp/1302955594/ref=sr_1_1
-261213,9781302956219,Amazon,Daredevil By Chip Zdarsky Omnibus Vol. 1 Tedesco Cover,69.82,https://www.amazon.com/Daredevil-Zdarsky-Omnibus-Tedesco-Cover/dp/1302956213/ref=sr_1_1
+261213,9781302956219,Amazon,Daredevil By Chip Zdarsky Omnibus Vol. 1 Tedesco Cover,70.06,https://www.amazon.com/Daredevil-Zdarsky-Omnibus-Tedesco-Cover/dp/1302956213/ref=sr_1_1
 261213,9781302957292,Amazon,Ultimate Spider-Man By Jonathan Hickman Vol. 1: Married With Children,16.55,https://www.amazon.com/Ultimate-Spider-Man-Jonathan-Hickman-Vol/dp/1302957295/ref=sr_1_1
 261213,9781302957308,Amazon,Ultimate Black Panther By Bryan Hill Vol. 1: Peace And War,12.32,https://www.amazon.com/Ultimate-Black-Panther-Bryan-Hill/dp/1302957309/ref=sr_1_1
 261213,9781302957513,Amazon,Ultimates By Deniz Camp Vol. 1: Fix The World,24.99,https://www.amazon.com/Ultimates-Deniz-Camp-Vol-World/dp/1302957511/ref=sr_1_1
 261213,9781302957810,Amazon,Amazing Spider-Man Epic Collection: The Secret Of The Petrified Tablet [New Printing] (Marvel Amazing Spider-Man),19.99,https://www.amazon.com/Amazing-Spider-Man-Epic-Collection-Petrified/dp/1302957813/ref=sr_1_1
-261213,9781302957834,Amazon,X-Men Epic Collection: Children Of The Atom [New Printing 2],24.5,https://www.amazon.com/X-Men-Epic-Collection-Children-Printing/dp/130295783X/ref=sr_1_1
+261213,9781302957834,Amazon,X-Men Epic Collection: Children Of The Atom [New Printing 2],49.99,https://www.amazon.com/X-Men-Epic-Collection-Children-Printing/dp/130295783X/ref=sr_1_1
 261213,9781302957902,Amazon,Amazing Spider-Man Epic Collection: Assassin Nation [New Printing],44.99,https://www.amazon.com/Amazing-Spider-Man-Epic-Collection-Assassin/dp/1302957902/ref=sr_1_1
 261213,9781302957964,Amazon,New X-Men Modern Era Epic Collection: E Is For Extinction (X-Men Epic Collection),44.99,https://www.amazon.com/New-X-Men-Modern-Epic-Collection/dp/1302957961/ref=sr_1_1
 261213,9781302958190,Amazon,Ultimates By Deniz Camp Vol. 3: Rescue Mission,18.63,https://www.amazon.com/Ultimates-Deniz-Camp-Vol-Mission/dp/1302958194/ref=sr_1_1
 261213,9781302958206,Amazon,Ultimates By Deniz Camp Vol. 4: Uprising,15.8,https://www.amazon.com/Ultimates-Deniz-Camp-Vol-Uprising/dp/1302958208/ref=sr_1_1
 261213,9781302958237,Amazon,Ultimate Black Panther By Bryan Hill Vol. 2: Gods And Kings,11.99,https://www.amazon.com/Ultimate-Black-Panther-Bryan-Hill/dp/1302958232/ref=sr_1_1
 261213,9781302958251,Amazon,Ultimate Black Panther By Bryan Hill Vol. 4: Destiny and Destruction,17.99,https://www.amazon.com/Ultimate-Black-Panther-Bryan-Hill/dp/1302958259/ref=sr_1_1
-261213,9781302958282,Amazon,Ultimate Spider-Man By Jonathan Hickman Vol. 2: The Paper,18.78,https://www.amazon.com/Ultimate-Spider-Man-Jonathan-Hickman-Vol/dp/1302958283/ref=sr_1_1
+261213,9781302958282,Amazon,Ultimate Spider-Man By Jonathan Hickman Vol. 2: The Paper,14.79,https://www.amazon.com/Ultimate-Spider-Man-Jonathan-Hickman-Vol/dp/1302958283/ref=sr_1_1
 261213,9781302958299,Amazon,Ultimate Spider-Man By Jonathan Hickman Vol. 3: Family Business,12.6,https://www.amazon.com/Ultimate-Spider-Man-Jonathan-Hickman-Vol/dp/1302958291/ref=sr_1_1
 261213,9781302958305,Amazon,Ultimate Spider-Man By Jonathan Hickman Vol. 4: One Last Day,18.63,https://www.amazon.com/Ultimate-Spider-Man-Jonathan-Hickman-Vol/dp/1302958305/ref=sr_1_1
 261213,9781302958336,Amazon,Ultimate X-Men By Peach Momoko Vol. 2: Children Of The Atom,13.58,https://www.amazon.com/Ultimate-X-Men-Peach-Momoko-Vol/dp/130295833X/ref=sr_1_1
@@ -1095,7 +1095,7 @@ date,isbn,retailer,title,price,url
 261213,9781302962029,Amazon,Jeph Loeb & Tim Sale: Hulk,18.63,https://www.amazon.com/Jeph-Loeb-Tim-Sale-Hulk/dp/1302962027/ref=sr_1_1
 261213,9781302962036,Amazon,Jeph Loeb & Tim Sale: Captain America (CAPTAIN AMERICA: WHITE),17.42,https://www.amazon.com/Jeph-Loeb-Tim-Sale-Captain/dp/1302962035/ref=sr_1_1
 261213,9781302962050,Amazon,Ultimate Wolverine Vol. 1: The Winter Soldier,15.8,https://www.amazon.com/Ultimate-Wolverine-Vol-Winter-Soldier/dp/1302962051/ref=sr_1_1
-261213,9781302962067,Amazon,Ultimate Wolverine Vol. 2: Logan,17.76,https://www.amazon.com/Ultimate-Wolverine-Vol-2-Logan/dp/130296206X/ref=sr_1_1
+261213,9781302962067,Amazon,Ultimate Wolverine Vol. 2: Logan,17.99,https://www.amazon.com/Ultimate-Wolverine-Vol-2-Logan/dp/130296206X/ref=sr_1_1
 261213,9781302963002,Amazon,Ultimate Spider-Man Epic Collection: Learning Curve,31.51,https://www.amazon.com/Ultimate-Spider-Man-Epic-Collection-Learning/dp/1302963007/ref=sr_1_1
 261213,9781302964023,Amazon,New Avengers Vol. 2: The Other Woman,13.6,https://www.amazon.com/New-Avengers-Vol-Other-Woman/dp/130296402X/ref=sr_1_1
 261213,9781302964726,Amazon,Amazing Spider-Man: Torn,16.82,https://www.amazon.com/Amazing-Spider-Man-J-Michael-Straczynski/dp/1302964720/ref=sr_1_1
@@ -1117,43 +1117,43 @@ date,isbn,retailer,title,price,url
 261213,9781302967123,Amazon,Amazing Spider-Man Modern Era Epic Collection: Spider-Island,38.89,https://www.amazon.com/Amazing-Spider-Man-Modern-Epic-Collection/dp/1302967126/ref=sr_1_1
 261213,9781302967147,Amazon,Deadpool Modern Era Epic Collection: X X Baby,41.84,https://www.amazon.com/Deadpool-Modern-Era-Epic-Collection/dp/1302967142/ref=sr_1_1
 261213,9781302967307,Amazon,Ultimate Endgame,16.77,https://www.amazon.com/Ultimate-Endgame-DENIZ-CAMP/dp/1302967304/ref=sr_1_1
-261213,9781302967826,Amazon,Punisher & Fury Max By Garth Ennis Omnibus Dave Johnson Cover (PUNISHER: THE PLATOON),82.99,https://www.amazon.com/Punisher-Garth-Omnibus-Johnson-PUNISHER/dp/1302967827/ref=sr_1_1
+261213,9781302967826,Amazon,Punisher & Fury Max By Garth Ennis Omnibus Dave Johnson Cover (PUNISHER: THE PLATOON),78.7,https://www.amazon.com/Punisher-Garth-Omnibus-Johnson-PUNISHER/dp/1302967827/ref=sr_1_1
 261213,9781302967857,Amazon,Amazing Spider-Man Epic Collection: Spider-Man No More [New Printing 2],49.99,https://www.amazon.com/Amazing-Spider-Man-Epic-Collection-Printing/dp/1302967851/ref=sr_1_1
-261213,9781302967888,Amazon,X-Men Epic Collection: The X-Cutioner's Song [New Printing],36.01,https://www.amazon.com/X-Men-Epic-Collection-X-Cutioners-Printing/dp/1302967886/ref=sr_1_1
+261213,9781302967888,Amazon,X-Men Epic Collection: The X-Cutioner's Song [New Printing],36.87,https://www.amazon.com/X-Men-Epic-Collection-X-Cutioners-Printing/dp/1302967886/ref=sr_1_1
 261213,9781302967949,Amazon,Ultimate Spider-Man Epic Collection: Hunted,42.99,https://www.amazon.com/Ultimate-Spider-Man-Epic-Collection-Hunted/dp/1302967940/ref=sr_1_1
 261213,9781302968120,Amazon,Ultimate Wolverine Vol. 3: The Maker's Mark,15.99,https://www.amazon.com/Ultimate-Wolverine-Vol-Makers-Mark/dp/1302968122/ref=sr_1_1
 261213,9781302968168,Amazon,Infamous Iron Man: The Rise Of Doom,14.98,https://www.amazon.com/Infamous-Iron-Man-Rise-Doom/dp/1302968165/ref=sr_1_1
 261213,9781302968342,Amazon,Daredevil: Back In Black,23.29,https://www.amazon.com/Daredevil-Back-Black-Charles-Soule/dp/1302968343/ref=sr_1_1
 261213,9781302968359,Amazon,Daredevil: The Dark Art (DAREDEVIL: BACK IN BLACK),21.98,https://www.amazon.com/Daredevil-Dark-DAREDEVIL-BACK-BLACK/dp/1302968351/ref=sr_1_1
-261213,9781302968458,Amazon,Doctor Doom Epic Collection: Revolution In Latveria,38.21,https://www.amazon.com/Doctor-Doom-Epic-Collection-Revolution/dp/1302968459/ref=sr_1_1
-261213,9781302968571,Amazon,Web Of Spider-Man Omnibus Vol. 2 Bob Budiansky Cover,142.9,https://www.amazon.com/Spider-Man-Omnibus-Vol-Budiansky-Cover/dp/1302968572/ref=sr_1_1
+261213,9781302968458,Amazon,Doctor Doom Epic Collection: Revolution In Latveria,37.2,https://www.amazon.com/Doctor-Doom-Epic-Collection-Revolution/dp/1302968459/ref=sr_1_1
+261213,9781302968571,Amazon,Web Of Spider-Man Omnibus Vol. 2 Bob Budiansky Cover,143.03,https://www.amazon.com/Spider-Man-Omnibus-Vol-Budiansky-Cover/dp/1302968572/ref=sr_1_1
 261213,9781302968632,Amazon,Wolverine: Not Dead Yet Omnibus Leinil Yu Cover,102.38,https://www.amazon.com/Wolverine-Dead-Omnibus-Leinil-Cover/dp/1302968637/ref=sr_1_1
 261213,9781302968663,Amazon,Spider-Man: Brand New Day [Marvel Compact],9.31,https://www.amazon.com/Spider-Man-Brand-New-Zeb-Wells/dp/1302968661/ref=sr_1_1
-261213,9781302968830,Amazon,Daredevil By Nocenti & Romita Jr. Omnibus Vol. 2 John Romita Jr. Cover,24.5,https://www.amazon.com/Daredevil-Nocenti-Romita-Omnibus-Cover/dp/1302968831/ref=sr_1_1
+261213,9781302968830,Amazon,Daredevil By Nocenti & Romita Jr. Omnibus Vol. 2 John Romita Jr. Cover,90.66,https://www.amazon.com/Daredevil-Nocenti-Romita-Omnibus-Cover/dp/1302968831/ref=sr_1_1
 261213,9781302968922,Amazon,Hulk: Smash Everything,17.99,https://www.amazon.com/Hulk-Smash-Everything-Ryan-North/dp/1302968920/ref=sr_1_1
 261213,9781302968939,Amazon,The Superior Foes Of Spider-Man,19.11,https://www.amazon.com/Superior-Foes-Spider-Man-Nick-Spencer/dp/1302968939/ref=sr_1_1
 261213,9781302969097,Amazon,Planet Hulk [Marvel Premier Collection],14.99,https://www.amazon.com/Planet-Hulk-Marvel-Premier-Collection/dp/1302969099/ref=sr_1_1
 261213,9781302969325,Amazon,"Punisher: Welcome Back, Frank [Marvel Premier Collection]",13.97,https://www.amazon.com/Punisher-Welcome-Marvel-Premier-Collection/dp/1302969323/ref=sr_1_1
-261213,9781302969691,Amazon,Wolverine Epic Collection: Valley Of Death,34.49,https://www.amazon.com/Wolverine-Epic-Collection-Valley-Death/dp/1302969692/ref=sr_1_1
+261213,9781302969691,Amazon,Wolverine Epic Collection: Valley Of Death,35.98,https://www.amazon.com/Wolverine-Epic-Collection-Valley-Death/dp/1302969692/ref=sr_1_1
 261213,9781302969776,Amazon,Spider-Girl Modern Era Epic Collection: Comes The Carnage!,36.7,https://www.amazon.com/Spider-Girl-Modern-Era-Epic-Collection/dp/1302969773/ref=sr_1_1
 261213,9781302969998,Amazon,Spider-Man Omnibus by Chip Zdarsky,,
 261213,9781302970024,Amazon,Miles Morales: Spider-Man Modern Era Epic Collection: Sitting In A Tree,41.43,https://www.amazon.com/Miles-Morales-Spider-Man-Collection-Sitting/dp/130297002X/ref=sr_1_1
 261213,9781302970291,Amazon,Avengers: Secret Wars [Marvel Premier Collection],13.97,https://www.amazon.com/Avengers-Secret-Marvel-Premier-Collection/dp/1302970291/ref=sr_1_1
 261213,9781302970567,Amazon,X-Men: Yesterday's X-Men [Marvel Premier Collection],14.99,https://www.amazon.com/X-Men-Yesterdays-Marvel-Premier-Collection/dp/1302970569/ref=sr_1_1
-261213,9781302970659,Amazon,Ultimate Spider-Man Omnibus Vol. 2 Mark Bagley Fiftieth Issue Cover [New Printing],74.87,https://www.amazon.com/Ultimate-Spider-Man-Omnibus-Fiftieth-Printing/dp/1302970658/ref=sr_1_1
+261213,9781302970659,Amazon,Ultimate Spider-Man Omnibus Vol. 2 Mark Bagley Fiftieth Issue Cover [New Printing],106.51,https://www.amazon.com/Ultimate-Spider-Man-Omnibus-Fiftieth-Printing/dp/1302970658/ref=sr_1_1
 261213,9781401201920,Amazon,"Birds of Prey, Vol. 1: Of Like Minds",36.49,https://www.amazon.com/Birds-Prey-Vol-Like-Minds/dp/140120192X/ref=sr_1_1
 261213,9781401207526,Amazon,Batman: Year One,10.48,https://www.amazon.com/Batman-Year-One-Frank-Miller/dp/1401207529/ref=sr_1_1
 261213,9781401212414,Amazon,Batman and Son (Batman (1940-2011)),12.99,https://www.amazon.com/Batman-Son-Grant-Morrison-ebook/dp/B0064W67F0/ref=sr_1_1
 261213,9781401213596,Amazon,Batman: Ego and Other Tails,16.77,https://www.amazon.com/Batman-Other-Tails-Darwyn-Cooke/dp/1401213596/ref=sr_1_1
 261213,9781401216269,Amazon,Batman: The Man Who Laughs,13.97,https://www.amazon.com/Batman-Man-Laughs-Ed-Brubaker/dp/1401216269/ref=sr_1_1
 261213,9781401216993,Amazon,"The Starman Omnibus, Vol. 1",,
-261213,9781401219215,Amazon,Y: The Last Man Book One,19.99,https://www.amazon.com/Y-Last-Man-Book-One/dp/140125151X/ref=sr_1_1
+261213,9781401219215,Amazon,Y: The Last Man Book One,15.49,https://www.amazon.com/Y-Last-Man-Book-One/dp/140125151X/ref=sr_1_1
 261213,9781401219239,Amazon,"Gotham Central, Book 1: In the Line of Duty",13.09,https://www.amazon.com/Gotham-Central-Book-Line-Duty/dp/1401220371/ref=sr_1_1
 261213,9781401220341,Amazon,Kingdom Come,,
-261213,9781401225759,Amazon,The Sandman Vol. 1: Preludes & Nocturnes (New Edition),16.5,https://www.amazon.com/Sandman-Vol-Preludes-Nocturnes-New/dp/1401225756/ref=sr_1_1
+261213,9781401225759,Amazon,The Sandman Vol. 1: Preludes & Nocturnes (New Edition),16.49,https://www.amazon.com/Sandman-Vol-Preludes-Nocturnes-New/dp/1401225756/ref=sr_1_1
 261213,9781401225766,Amazon,Batman: R.I.P. by Grant Morrison and Tony S. Daniel: Absolute Edition (Batman R.i.p. Absolute Edition),66.98,https://www.amazon.com/Batman-R-I-P-Morrison-Daniel-Absolute/dp/1799507602/ref=sr_1_1
-261213,9781401229870,Amazon,Batman & Robin Vol. 1: Batman Reborn (New Edition),18.42,https://www.amazon.com/Batman-Robin-1-Reborn/dp/1779524404/ref=sr_1_1
-261213,9781401231453,Amazon,Batman: Under the Red Hood: The Deluxe Edition,41.89,https://www.amazon.com/Batman-Under-Hood-Judd-Winick/dp/1779523149/ref=sr_1_1
+261213,9781401229870,Amazon,Batman & Robin Vol. 1: Batman Reborn (New Edition),18.59,https://www.amazon.com/Batman-Robin-1-Reborn/dp/1779524404/ref=sr_1_1
+261213,9781401231453,Amazon,Batman: Under the Red Hood: The Deluxe Edition,41.59,https://www.amazon.com/Batman-Under-Hood-Judd-Winick/dp/1779523149/ref=sr_1_1
 261213,9781401232054,Amazon,All-Star Superman,0.0,https://www.amazon.com/Audible-All-Star-Superman/dp/B0F7J2Y2PQ/ref=sr_1_1
 261213,9781401232078,Amazon,Batman: The Black Mirror,15.61,https://www.amazon.com/Batman-Black-Mirror-Scott-Snyder/dp/1401232078/ref=sr_1_1
 261213,9781401232597,Amazon,Batman: The Long Halloween,19.41,https://www.amazon.com/Batman-Long-Halloween-Jeph-Loeb/dp/1401232590/ref=sr_1_1
@@ -1173,42 +1173,42 @@ date,isbn,retailer,title,price,url
 261213,9781401244163,Amazon,Legion of Super-Heroes: The Great Darkness Saga Deluxe Edition (2025 Edition),28.0,https://www.amazon.com/Legion-Super-Heroes-Great-Darkness-Deluxe/dp/1799500667/ref=sr_1_1
 261213,9781401245252,Amazon,Watchmen (2019 Edition),0.0,https://www.amazon.com/Watchmen-2019-Alan-Moore-ebook/dp/B07ST6DPBQ/ref=sr_1_1
 261213,9781401248888,Amazon,DC: The New Frontier Deluxe Edition,58.0,https://www.amazon.com/DC-Frontier-Deluxe-Darwyn-Cooke/dp/1401248888/ref=sr_1_1
-261213,9781401251345,Amazon,Green Lantern by Geoff Johns Omnibus Vol. 1,89.09,https://www.amazon.com/Green-Lantern-Geoff-Johns-Omnibus/dp/140125134X/ref=sr_1_1
+261213,9781401251345,Amazon,Green Lantern by Geoff Johns Omnibus Vol. 1,90.0,https://www.amazon.com/Green-Lantern-Geoff-Johns-Omnibus/dp/140125134X/ref=sr_1_1
 261213,9781401251468,Amazon,Punk Rock Jesus Deluxe Edition,16.19,https://www.amazon.com/Punk-Rock-Jesus-Deluxe-Murphy/dp/1401251463/ref=sr_1_1
 261213,9781401253134,Amazon,Justice League International Vol. 1,9.99,https://www.amazon.com/Justice-League-International-Vol-1-ebook/dp/B00K7EIXA8/ref=sr_1_1
 261213,9781401254728,Amazon,Gotham Academy Vol. 1: Welcome to Gotham Academy (The New 52),9.59,https://www.amazon.com/Gotham-Academy-Vol-Welcome-New/dp/1401254721/ref=sr_1_1
 261213,9781401255268,Amazon,Green Lantern by Geoff Johns Omnibus Vol. 2,87.74,https://www.amazon.com/Green-Lantern-Geoff-Johns-Omnibus/dp/1401255264/ref=sr_1_1
 261213,9781401257965,Amazon,Absolute Green Lantern/Green Arrow,,
 261213,9781401257989,Amazon,Batgirl Vol. 1: Batgirl of Burnside,11.49,https://www.amazon.com/Batgirl-Vol-1-Burnside/dp/1401257984/ref=sr_1_1
-261213,9781401258207,Amazon,Green Lantern by Geoff Johns Omnibus Vol. 3,86.63,https://www.amazon.com/Green-Lantern-Geoff-Johns-Omnibus/dp/1401258204/ref=sr_1_1
+261213,9781401258207,Amazon,Green Lantern by Geoff Johns Omnibus Vol. 3,83.42,https://www.amazon.com/Green-Lantern-Geoff-Johns-Omnibus/dp/1401258204/ref=sr_1_1
 261213,9781401258238,Amazon,Justice League: A League of One,30.33,https://www.amazon.com/Justice-League-One-Christopher-Moeller/dp/1401258239/ref=sr_1_1
-261213,9781401258313,Amazon,Suicide Squad Vol. 1: Trial by Fire,14.0,https://www.amazon.com/Suicide-Squad-Vol-Trial-Fire/dp/140125831X/ref=sr_1_1
+261213,9781401258313,Amazon,Suicide Squad Vol. 1: Trial by Fire,13.97,https://www.amazon.com/Suicide-Squad-Vol-Trial-Fire/dp/140125831X/ref=sr_1_1
 261213,9781401263119,Amazon,Batman: The Dark Knight Returns 30th Anniversary Edition,19.99,https://www.amazon.com/Batman-Dark-Knight-Returns-Anniversary/dp/1401263119/ref=sr_1_1
 261213,9781401263126,Amazon,Doom Patrol Book One,28.19,https://www.amazon.com/Doom-Patrol-Book-Grant-Morrison/dp/1401263127/ref=sr_1_1
-261213,9781401263522,Amazon,BATGIRL VOL. 2: TO THE DEATH,9.99,https://www.amazon.com/BATGIRL-VOL-DEATH-Kelley-Puckett/dp/1401263526/ref=sr_1_1
-261213,9781401265854,Amazon,Batgirl (2000-2006) Vol. 3: Point Blank,9.99,https://www.amazon.com/Batgirl-2000-2006-Vol-Point-Blank-ebook/dp/B01N2IHWK6/ref=sr_1_1
+261213,9781401263522,Amazon,BATGIRL VOL. 2: TO THE DEATH,7.99,https://www.amazon.com/BATGIRL-VOL-DEATH-Kelley-Puckett/dp/1401263526/ref=sr_1_1
+261213,9781401265854,Amazon,Batgirl (2000-2006) Vol. 3: Point Blank,7.99,https://www.amazon.com/Batgirl-2000-2006-Vol-Point-Blank-ebook/dp/B01N2IHWK6/ref=sr_1_1
 261213,9781401267353,Amazon,The Flash by Mark Waid Book One,193.99,https://www.amazon.com/Flash-Mark-Waid-Book-One/dp/1401267351/ref=sr_1_1
 261213,9781401267452,Amazon,Injustice: Gods Among Us Year One: The Complete Collection,21.37,https://www.amazon.com/Injustice-Gods-Among-Complete-Collection/dp/1401262791/ref=sr_1_1
 261213,9781401268237,Amazon,Deathstroke (2016-) Vol. 1: The Professional,9.99,https://www.amazon.com/Deathstroke-2016-Vol-1-Professional-ebook/dp/B01LWSRZUQ/ref=sr_1_1
 261213,9781401270261,Amazon,52 Vol. 1: New Edition,0.0,https://www.amazon.com/52-Vol-1-Geoff-Johns-ebook/dp/B01EZG38XK/ref=sr_1_1
-261213,9781401271947,Amazon,Wonder Woman by George Perez Vol. 1 (2024 Edition),39.02,https://www.amazon.com/Wonder-Woman-1-George-Perez/dp/1779527551/ref=sr_1_1
+261213,9781401271947,Amazon,Wonder Woman by George Perez Vol. 1 (2024 Edition),39.99,https://www.amazon.com/Wonder-Woman-1-George-Perez/dp/1779527551/ref=sr_1_1
 261213,9781401274375,Amazon,Absolute Justice League: Origin,66.32,https://www.amazon.com/Absolute-Justice-League-Geoff-Johns/dp/1401274374/ref=sr_1_1
 261213,9781401278991,Amazon,Doom Patrol by Gerard Way and Nick Derington: The Deluxe Edition,43.89,https://www.amazon.com/Doom-Patrol-Gerard-Nick-Derington/dp/1779521383/ref=sr_1_1
 261213,9781401283292,Amazon,Harley Quinn: Breaking Glass,9.99,https://www.amazon.com/Harley-Quinn-Breaking-Mariko-Tamaki/dp/1401283292/ref=sr_1_1
 261213,9781401283544,Amazon,Mister Miracle,24.99,https://www.amazon.com/Mister-Miracle-Tom-King/dp/1401283543/ref=sr_1_1
-261213,9781401284626,Amazon,Absolute Kingdom Come (New Edition),71.91,https://www.amazon.com/Absolute-Kingdom-Come-Mark-Waid/dp/1401284620/ref=sr_1_1
+261213,9781401284626,Amazon,Absolute Kingdom Come (New Edition),62.58,https://www.amazon.com/Absolute-Kingdom-Come-Mark-Waid/dp/1401284620/ref=sr_1_1
 261213,9781401286231,Amazon,Teen Titans: Raven,9.51,https://www.amazon.com/Teen-Titans-Raven-Kami-Garcia/dp/1401286232/ref=sr_1_1
 261213,9781401287191,Amazon,Teen Titans: Beast Boy,9.1,https://www.amazon.com/Teen-Titans-Beast-Kami-Garcia/dp/1401287190/ref=sr_1_1
 261213,9781401288136,Amazon,Flash & Green Lantern: The Brave & The Bold Deluxe Edition (Flash & Green Lantern: The Brave & The Bold (1999-2000)),14.74,https://www.amazon.com/Flash-Green-Lantern-Deluxe-1999-2000-ebook/dp/B07PZR687W/ref=sr_1_1
 261213,9781401290832,Amazon,All-Star Superman,17.46,https://www.amazon.com/All-Star-Superman-DC-Black-Label/dp/1401290833/ref=sr_1_1
 261213,9781401292317,Amazon,The Authority Omnibus,,
-261213,9781401295295,Amazon,The Green Lantern Vol. 1: Intergalactic Lawman,20.75,https://www.amazon.com/Green-Lantern-Vol-Intergalactic-Lawman/dp/1401291392/ref=sr_1_1
+261213,9781401295295,Amazon,The Green Lantern Vol. 1: Intergalactic Lawman,20.28,https://www.amazon.com/Green-Lantern-Vol-Intergalactic-Lawman/dp/1401291392/ref=sr_1_1
 261213,9781401295325,Amazon,The Flash by Geoff Johns Omnibus Vol. 1,73.07,https://www.amazon.com/Flash-Geoff-Johns-Omnibus-Vol/dp/1401295320/ref=sr_1_1
 261213,9781401297244,Amazon,Batman: Hush (New Edition),15.26,https://www.amazon.com/Batman-Hush-New-Jeph-Loeb/dp/1401297242/ref=sr_1_1
 261213,9781506702162,Amazon,Moebius Library: The World of Edena,37.79,https://www.amazon.com/Moebius-Library-World-Edena/dp/1506702163/ref=sr_1_1
 261213,9781506711423,Amazon,The Umbrella Academy Volume 3: Hotel Oblivion,12.3,https://www.amazon.com/Umbrella-Academy-Hotel-Oblivion/dp/1506711421/ref=sr_1_1
 261213,9781506726823,Amazon,Cyberpunk 2077 Omnibus Volume 1,,
-261213,9781524108595,Amazon,The Boys Omnibus Vol. 1 (BOYS OMNIBUS TP 2018),25.5,https://www.amazon.com/Boys-Omnibus-Vol-TPB/dp/1524108596/ref=sr_1_1
+261213,9781524108595,Amazon,The Boys Omnibus Vol. 1 (BOYS OMNIBUS TP 2018),25.28,https://www.amazon.com/Boys-Omnibus-Vol-TPB/dp/1524108596/ref=sr_1_1
 261213,9781524109707,Amazon,The Boys Omnibus Vol. 2 (BOYS OMNIBUS TP 2018),22.6,https://www.amazon.com/Boys-Omnibus-Vol-TPB/dp/1524109703/ref=sr_1_1
 261213,9781524111403,Amazon,The Boys Omnibus Vol. 4 (BOYS OMNIBUS TP 2018),26.71,https://www.amazon.com/Boys-Omnibus-Vol-TP/dp/1524111406/ref=sr_1_1
 261213,9781534300286,Amazon,Kill or Be Killed Volume 1,9.99,https://www.amazon.com/Kill-Be-Killed-Ed-Brubaker/dp/1534300287/ref=sr_1_1
@@ -1230,7 +1230,7 @@ date,isbn,retailer,title,price,url
 261213,9781534323865,Amazon,It's Lonely at the Centre of the Earth,12.08,https://www.amazon.com/Its-Lonely-at-Centre-Earth/dp/1534323864/ref=sr_1_1
 261213,9781534324749,Amazon,Do a Powerbomb,18.22,https://www.amazon.com/Do-Powerbomb-Daniel-Warren-Johnson/dp/1534324747/ref=sr_1_1
 261213,9781534324770,Amazon,Radiant Black Volume 4: Two-In-One (Massive-Verse),15.51,https://www.amazon.com/Radiant-Black-Massive-Verse-Book/dp/1534324771/ref=sr_1_1
-261213,9781534325197,Amazon,Clementine Book Two,9.28,https://www.amazon.com/Clementine-Book-Two-2/dp/1534325190/ref=sr_1_1
+261213,9781534325197,Amazon,Clementine Book Two,5.28,https://www.amazon.com/Clementine-Book-Two-2/dp/1534325190/ref=sr_1_1
 261213,9781534325937,Amazon,Lovesick,16.77,https://www.amazon.com/Lovesick-Luana-Vecchio/dp/153432593X/ref=sr_1_1
 261213,9781534327764,Amazon,Invincible Complete Library Hardcover Vol. 6,51.47,https://www.amazon.com/Invincible-Complete-Library-Hardcover-Vol/dp/1534327762/ref=sr_1_1
 261213,9781534328013,Amazon,Invincible Volume 9 (New Edition),9.45,https://www.amazon.com/Invincible-9-New-Robert-Kirkman/dp/1534328017/ref=sr_1_1
@@ -1240,15 +1240,15 @@ date,isbn,retailer,title,price,url
 261213,9781534328075,Amazon,G.I. Joe Vol. 1: The Cobra Strikes!,15.06,https://www.amazon.com/G-I-Joe-Vol-Cobra-Strikes/dp/1534328076/ref=sr_1_1
 261213,9781534328297,Amazon,East of West: The End Times Compendium,34.99,https://www.amazon.com/East-West-End-Times-Compendium/dp/1534328297/ref=sr_1_1
 261213,9781534329553,Amazon,Scarlett Vol. 1 (Energon Universe),8.9,https://www.amazon.com/Scarlett-Energon-Universe-Kelly-Thompson/dp/1534329552/ref=sr_1_1
-261213,9781534329898,Amazon,Transformers Vol. 3: Combiner Chaos,15.83,https://www.amazon.com/Transformers-Vol-3-Combiner-Chaos/dp/1534329897/ref=sr_1_1
+261213,9781534329898,Amazon,Transformers Vol. 3: Combiner Chaos,15.81,https://www.amazon.com/Transformers-Vol-3-Combiner-Chaos/dp/1534329897/ref=sr_1_1
 261213,9781534329904,Amazon,G.I. Joe Vol. 2: Bludd's Revenge,15.12,https://www.amazon.com/G-I-Joe-Vol-Bludds-Revenge/dp/1534329900/ref=sr_1_1
-261213,9781534329928,Amazon,Invincible Volume 15 (New Edition),3.04,https://www.amazon.com/Invincible-15-New-Robert-Kirkman/dp/1534329927/ref=sr_1_1
+261213,9781534329928,Amazon,Invincible Volume 15 (New Edition),10.33,https://www.amazon.com/Invincible-15-New-Robert-Kirkman/dp/1534329927/ref=sr_1_1
 261213,9781534329935,Amazon,Invincible Universe: Battle Beast Vol. 2: The Emissary,15.83,https://www.amazon.com/Invincible-Universe-Battle-Beast-Emissary/dp/1534329935/ref=sr_1_1
 261213,9781534330085,Amazon,Invincible Volume 14 (New Edition),12.7,https://www.amazon.com/Invincible-14-New-Robert-Kirkman/dp/1534330089/ref=sr_1_1
 261213,9781534330306,Amazon,Invincible Universe: Capes Vol. 1: Punching the Clock,13.3,https://www.amazon.com/Invincible-Universe-Capes-Punching-Clock/dp/1534330305/ref=sr_1_1
 261213,9781534330382,Amazon,I Was a Fashion School Serial Killer,15.58,https://www.amazon.com/Was-Fashion-School-Serial-Killer/dp/1534330380/ref=sr_1_1
-261213,9781534330405,Amazon,G.I. Joe Vol. 4: The Hunt for Energon,15.99,https://www.amazon.com/G-I-Joe-Vol-Hunt-Energon/dp/1534330402/ref=sr_1_1
-261213,9781534330566,Amazon,Tech Jacket Compendium Vol. 1 (Invincible),25.63,https://www.amazon.com/Tech-Jacket-Compendium-Vol-Invincible/dp/1534330569/ref=sr_1_1
+261213,9781534330405,Amazon,G.I. Joe Vol. 4: The Hunt for Energon,16.67,https://www.amazon.com/G-I-Joe-Vol-Hunt-Energon/dp/1534330402/ref=sr_1_1
+261213,9781534330566,Amazon,Tech Jacket Compendium Vol. 1 (Invincible),22.92,https://www.amazon.com/Tech-Jacket-Compendium-Vol-Invincible/dp/1534330569/ref=sr_1_1
 261213,9781534330849,Amazon,The Power Fantasy Volume 3: The End of History,15.83,https://www.amazon.com/Power-Fantasy-End-History/dp/1534330844/ref=sr_1_1
 261213,9781534330948,Amazon,Assorted Crisis Events Volume 2,16.99,https://www.amazon.com/Assorted-Crisis-Events-Deniz-Camp/dp/1534330941/ref=sr_1_1
 261213,9781534331457,Amazon,Barrier: The Collected Edition,19.99,https://www.amazon.com/Barrier-Collected-Brian-K-Vaughan/dp/153433145X/ref=sr_1_1
@@ -1281,7 +1281,7 @@ date,isbn,retailer,title,price,url
 261213,9781534367364,Amazon,Rook: Exodus Volume 1: Fight or Flight,15.83,https://www.amazon.com/Rook-Exodus-Flight-Geoff-Johns/dp/1534367365/ref=sr_1_1
 261213,9781534375062,Amazon,Invincible Volume 7 (New Edition),13.97,https://www.amazon.com/Invincible-7-New-Robert-Kirkman/dp/1534375066/ref=sr_1_1
 261213,9781534395565,Amazon,The Power Fantasy Volume 1: The Superpowers,9.31,https://www.amazon.com/Power-Fantasy-1-Superpowers/dp/1534395563/ref=sr_1_1
-261213,9781534396807,Amazon,Invincible Volume 8 (New Edition),9.99,https://www.amazon.com/Invincible-8-New-Robert-Kirkman/dp/1534396802/ref=sr_1_1
+261213,9781534396807,Amazon,Invincible Volume 8 (New Edition),10.78,https://www.amazon.com/Invincible-8-New-Robert-Kirkman/dp/1534396802/ref=sr_1_1
 261213,9781534397378,Amazon,Clementine Book Three,12.6,https://www.amazon.com/Clemetine-Book-Three-Tillie-Walden/dp/153439737X/ref=sr_1_1
 261213,9781534397705,Amazon,The Complete Invincible Library Volume 5,78.99,https://www.amazon.com/Complete-Invincible-Library-5/dp/1534397701/ref=sr_1_1
 261213,9781534398085,Amazon,Invincible Volume 4 (New Edition),13.97,https://www.amazon.com/Invincible-4-New-Robert-Kirkman/dp/1534398082/ref=sr_1_1
@@ -1307,12 +1307,12 @@ date,isbn,retailer,title,price,url
 261213,9781582407180,Amazon,"The Complete Invincible Library, Vol. 1",79.99,https://www.amazon.com/Complete-Invincible-Library-Vol/dp/1582407185/ref=sr_1_1
 261213,9781582407753,Amazon,"The Walking Dead, Vol. 2: Miles Behind Us",9.26,https://www.amazon.com/Walking-Dead-Vol-Miles-Behind/dp/1582407754/ref=sr_1_1
 261213,9781582408057,Amazon,"The Walking Dead, Vol. 3: Safety Behind Bars",10.02,https://www.amazon.com/Walking-Dead-Vol-Safety-Behind/dp/158240805X/ref=sr_1_1
-261213,9781582408286,Amazon,"The Walking Dead, Vol. 7: The Calm Before",14.8,https://www.amazon.com/Walking-Dead-Vol-Calm-Before/dp/1582408289/ref=sr_1_1
+261213,9781582408286,Amazon,"The Walking Dead, Vol. 7: The Calm Before",13.31,https://www.amazon.com/Walking-Dead-Vol-Calm-Before/dp/1582408289/ref=sr_1_1
 261213,9781582408835,Amazon,"The Walking Dead, Vol. 8: Made to Suffer",13.97,https://www.amazon.com/Walking-Dead-Vol-Made-Suffer/dp/1582408831/ref=sr_1_1
 261213,9781593070946,Amazon,"Hellboy, Vol. 1: Seed of Destruction",17.99,https://www.amazon.com/Hellboy-Vol-1-Seed-Destruction/dp/1593070942/ref=sr_1_1
 261213,9781593076405,Amazon,Commencement,,
 261213,9781593079789,Amazon,"The Umbrella Academy, Vol. 1",9.99,https://www.amazon.com/Umbrella-Academy-Vol-1/dp/1593079788/ref=sr_1_1
-261213,9781595823458,Amazon,The Umbrella Academy: Dallas,17.97,https://www.amazon.com/Umbrella-Academy-2-Dallas/dp/159582345X/ref=sr_1_1
+261213,9781595823458,Amazon,The Umbrella Academy: Dallas,17.2,https://www.amazon.com/Umbrella-Academy-2-Dallas/dp/159582345X/ref=sr_1_1
 261213,9781595828934,Amazon,Grendel Omnibus Volume 1: Hunter Rose,,
 261213,9781607060222,Amazon,Walking Dead Volume 9: Here We Remain,8.79,https://www.amazon.com/Walking-Dead-Here-We-Remain/dp/1607060221/ref=sr_1_1
 261213,9781607060758,Amazon,"The Walking Dead, Vol. 10: What We Become",14.99,https://www.amazon.com/Walking-Dead-Vol-10-Become/dp/1607060752/ref=sr_1_1
@@ -1326,7 +1326,7 @@ date,isbn,retailer,title,price,url
 261213,9781607064213,Amazon,The Complete Invincible Library Volume 3,89.79,https://www.amazon.com/Complete-Invincible-Library-Hc/dp/1607064219/ref=sr_1_1
 261213,9781607065968,Amazon,The Walking Dead: Compendium Two,29.63,https://www.amazon.com/Walking-Dead-Compendium-Two/dp/1607065967/ref=sr_1_1
 261213,9781607066019,Amazon,"Saga, Vol. 1",7.51,https://www.amazon.com/Saga-Vol-1-Brian-Vaughan/dp/1607066017/ref=sr_1_1
-261213,9781607067702,Amazon,East of West Volume 1: The Promise,13.54,https://www.amazon.com/East-West-Promise-Jonathan-Hickman/dp/1607067706/ref=sr_1_1
+261213,9781607067702,Amazon,East of West Volume 1: The Promise,13.3,https://www.amazon.com/East-West-Promise-Jonathan-Hickman/dp/1607067706/ref=sr_1_1
 261213,9781607067726,Amazon,Invincible Compendium Volume 2,39.99,https://www.amazon.com/Invincible-Compendium-2-Robert-Kirkman/dp/1607067722/ref=sr_1_1
 261213,9781607069461,Amazon,Sex Criminals Volume 1: One Weird Trick,9.99,https://www.amazon.com/Sex-Criminals-One-Weird-Trick/dp/1607069466/ref=sr_1_1
 261213,9781613770078,Amazon,"Teenage Mutant Ninja Turtles: The Ultimate Collection, Vol. 1",29.99,https://www.amazon.com/Teenage-Mutant-Ninja-Turtles-Collection/dp/1631409905/ref=sr_1_1
@@ -1338,11 +1338,11 @@ date,isbn,retailer,title,price,url
 261213,9781632158864,Amazon,Head Lopper Volume 1: The Island or a Plague of Beasts,11.85,https://www.amazon.com/Head-Lopper-Island-Plague-Beasts/dp/1632158868/ref=sr_1_1
 261213,9781684056873,Amazon,Teenage Mutant Ninja Turtles: Reborn Vol. 1: From The Ashes,0.0,https://www.amazon.com/Teenage-Mutant-Ninja-Turtles-Reborn-ebook/dp/B08669RY5F/ref=sr_1_1
 261213,9781684058419,Amazon,Teenage Mutant Ninja Turtles: The Last Ronin,15.68,https://www.amazon.com/Teenage-Mutant-Ninja-Turtles-Ronin/dp/1684058414/ref=sr_1_1
-261213,9781684157648,Amazon,Something is Killing the Children Book One Deluxe Edition,31.17,https://www.amazon.com/Something-Killing-Children-Book-Deluxe/dp/1684157641/ref=sr_1_1
+261213,9781684157648,Amazon,Something is Killing the Children Book One Deluxe Edition,28.65,https://www.amazon.com/Something-Killing-Children-Book-Deluxe/dp/1684157641/ref=sr_1_1
 261213,9781684158058,Amazon,The Many Deaths of Laila Starr,14.99,https://www.amazon.com/Many-Deaths-Laila-Starr/dp/1684158052/ref=sr_1_1
 261213,9781779501127,Amazon,Watchmen (2019 Edition),13.68,https://www.amazon.com/Watchmen-2019-Alan-Moore/dp/1779501129/ref=sr_1_1
-261213,9781779502131,Amazon,The Green Lantern Vol. 1: Intergalactic Lawman,20.75,https://www.amazon.com/Green-Lantern-Vol-Intergalactic-Lawman/dp/1401291392/ref=sr_1_1
-261213,9781779503862,Amazon,Teen Titans: Beast Boy Loves Raven,9.03,https://www.amazon.com/Teen-Titans-Beast-Loves-Raven/dp/1779503865/ref=sr_1_1
+261213,9781779502131,Amazon,The Green Lantern Vol. 1: Intergalactic Lawman,20.28,https://www.amazon.com/Green-Lantern-Vol-Intergalactic-Lawman/dp/1401291392/ref=sr_1_1
+261213,9781779503862,Amazon,Teen Titans: Beast Boy Loves Raven,9.11,https://www.amazon.com/Teen-Titans-Beast-Loves-Raven/dp/1779503865/ref=sr_1_1
 261213,9781779504210,Amazon,Superman Smashes the Klan,10.48,https://www.amazon.com/Superman-Smashes-Klan-Gene-Luen/dp/1779504217/ref=sr_1_1
 261213,9781779504463,Amazon,The Batman Who Laughs,18.63,https://www.amazon.com/Batman-Who-Laughs-Scott-Snyder/dp/1779504462/ref=sr_1_1
 261213,9781779507198,Amazon,Batgirl Returns Omnibus,,
@@ -1358,14 +1358,14 @@ date,isbn,retailer,title,price,url
 261213,9781779517272,Amazon,Flashpoint (New Edition),18.63,https://www.amazon.com/Flashpoint-2024-Geoff-Johns/dp/1779517270/ref=sr_1_1
 261213,9781779517999,Amazon,Teen Titans: Starfire,9.7,https://www.amazon.com/Teen-Titans-Starfire-Kami-Garcia/dp/1779517998/ref=sr_1_1
 261213,9781779520050,Amazon,Nightwing: Fear State,17.99,https://www.amazon.com/Nightwing-Fear-State-Tom-Taylor/dp/1779520050/ref=sr_1_1
-261213,9781779521149,Amazon,Nightwing: The Joker War,12.19,https://www.amazon.com/Nightwing-Joker-War-Dan-Jurgens/dp/1779521146/ref=sr_1_1
+261213,9781779521149,Amazon,Nightwing: The Joker War,7.16,https://www.amazon.com/Nightwing-Joker-War-Dan-Jurgens/dp/1779521146/ref=sr_1_1
 261213,9781779523020,Amazon,Nightwing Vol. 2: Get Grayson,16.77,https://www.amazon.com/Nightwing-2-Grayson-Tom-Taylor/dp/1779523025/ref=sr_1_1
 261213,9781779525031,Amazon,Poison Ivy Vol. 1: The Virtuous Cycle,16.99,https://www.amazon.com/Poison-Ivy-Vol-Virtuous-Cycle/dp/1779525036/ref=sr_1_1
 261213,9781779525123,Amazon,Titans Vol. 1: Out of the Shadows,16.99,https://www.amazon.com/Titans-Vol-1-Out-Shadows/dp/1779525125/ref=sr_1_1
 261213,9781779525222,Amazon,Nightwing Vol. 3: The Battle for Blüdhaven's Heart,16.98,https://www.amazon.com/Nightwing-3-Battle-Bl%C3%BCdhavens-Heart/dp/1779525222/ref=sr_1_1
 261213,9781779525673,Amazon,JLA Book One,31.11,https://www.amazon.com/JLA-1-Grant-Morrison/dp/1779525672/ref=sr_1_1
-261213,9781779525888,Amazon,Justice League Dark: Rebirth Omnibus,73.24,https://www.amazon.com/Justice-League-Dark-Rebirth-Omnibus/dp/1779525885/ref=sr_1_1
-261213,9781779526311,Amazon,Absolute Justice League: The World's Greatest Super-Heroes by Alex Ross & Paul Dini (New Edition),48.88,https://www.amazon.com/Absolute-Justice-League-Greatest-Super-Heroes/dp/1779526318/ref=sr_1_1
+261213,9781779525888,Amazon,Justice League Dark: Rebirth Omnibus,81.98,https://www.amazon.com/Justice-League-Dark-Rebirth-Omnibus/dp/1779525885/ref=sr_1_1
+261213,9781779526311,Amazon,Absolute Justice League: The World's Greatest Super-Heroes by Alex Ross & Paul Dini (New Edition),51.93,https://www.amazon.com/Absolute-Justice-League-Greatest-Super-Heroes/dp/1779526318/ref=sr_1_1
 261213,9781779526526,Amazon,Batman: Detective Comics Vol. 1: Gotham Nocturne: Overture (Detective Comics (2016-)),0.0,https://www.amazon.com/Batman-Detective-Comics-Nocturne-Overture-ebook/dp/B0CFZ5H915/ref=sr_1_1
 261213,9781779526984,Amazon,"The Flash by Joshua Williamson Omnibus Vol. 1 (Flash Omnibus, 1)",85.13,https://www.amazon.com/Flash-Omnibus-1-Joshua-Williamson/dp/1779526989/ref=sr_1_1
 261213,9781779527028,Amazon,Batman: City of Madness,17.19,https://www.amazon.com/Batman-City-Madness-Christian-Ward/dp/1799509532/ref=sr_1_1
@@ -1378,7 +1378,7 @@ date,isbn,retailer,title,price,url
 261213,9781779527332,Amazon,Wonder Woman: Earth One: DC Compact Comics Edition,8.99,https://www.amazon.com/Wonder-Woman-Earth-Grant-Morrison/dp/1779527330/ref=sr_1_1
 261213,9781779527349,Amazon,American Vampire Book One: DC Compact Comics Edition,8.99,https://www.amazon.com/American-Vampire-Dc-Compact-Comics/dp/1779527349/ref=sr_1_1
 261213,9781779527585,Amazon,Absolute Justice (New Edition),83.56,https://www.amazon.com/Absolute-Justice-Alex-Ross/dp/1779527586/ref=sr_1_1
-261213,9781779527653,Amazon,Green Lantern by Geoff Johns Book One (New Edition),29.39,https://www.amazon.com/Green-Lantern-1-Geoff-Johns/dp/1779527659/ref=sr_1_1
+261213,9781779527653,Amazon,Green Lantern by Geoff Johns Book One (New Edition),28.41,https://www.amazon.com/Green-Lantern-1-Geoff-Johns/dp/1779527659/ref=sr_1_1
 261213,9781779527882,Amazon,Poison Ivy Vol. 2: Unethical Consumption,17.99,https://www.amazon.com/Poison-Ivy-2-Unethical-Consumption/dp/1779527888/ref=sr_1_1
 261213,9781779528025,Amazon,Nightwing Vol. 4: The Leap,16.99,https://www.amazon.com/Nightwing-4-Leap-Tom-Taylor/dp/1779528027/ref=sr_1_1
 261213,9781779528100,Amazon,Poison Ivy Vol. 3: Mourning Sickness,17.99,https://www.amazon.com/Poison-Ivy-3-Mourning-Sickness/dp/1779529414/ref=sr_1_1
@@ -1415,7 +1415,7 @@ date,isbn,retailer,title,price,url
 261213,9781799503125,Amazon,Wonder Woman Vol. 4: The Island of Mice and Men,17.99,https://www.amazon.com/Wonder-Woman-Vol-Island-Mice/dp/1799503127/ref=sr_1_1
 261213,9781799503132,Amazon,V for Vendetta: DC Compact Comics Edition,8.99,https://www.amazon.com/V-Vendetta-DC-Compact-Comics/dp/1799503135/ref=sr_1_1
 261213,9781799503170,Amazon,Elseworlds: Justice League Omnibus Vol. 1,101.58,https://www.amazon.com/Elseworlds-Justice-League-Omnibus-Vol/dp/1799503178/ref=sr_1_1
-261213,9781799503262,Amazon,DC Finest: Green Lantern: Earth's Other Green Lantern,39.99,https://www.amazon.com/DC-Finest-Green-Lantern-Earths/dp/1799503267/ref=sr_1_1
+261213,9781799503262,Amazon,DC Finest: Green Lantern: Earth's Other Green Lantern,35.0,https://www.amazon.com/DC-Finest-Green-Lantern-Earths/dp/1799503267/ref=sr_1_1
 261213,9781799503361,Amazon,DC Finest: Wonder Woman: Introducing Wonder Woman,29.95,https://www.amazon.com/DC-Finest-Wonder-Woman-Introducing/dp/1799503364/ref=sr_1_1
 261213,9781799505198,Amazon,Absolute Flash Vol. 1: Of Two Worlds (Absolute Universe),15.29,https://www.amazon.com/Absolute-Flash-Vol-Worlds-Universe/dp/1799505197/ref=sr_1_1
 261213,9781799505211,Amazon,Absolute Martian Manhunter Vol. 1: Martian Vision (Absolute Universe),15.86,https://www.amazon.com/Absolute-Martian-Manhunter-Vol-Universe/dp/1799505219/ref=sr_1_1
@@ -1431,7 +1431,7 @@ date,isbn,retailer,title,price,url
 261213,9781799505662,Amazon,The Bat-Man: Second Knight,20.3,https://www.amazon.com/Bat-Man-Second-Knight-Mike-Perkins/dp/1799505669/ref=sr_1_1
 261213,9781799505686,Amazon,DC X SONIC THE HEDGEHOG,15.76,https://www.amazon.com/DC-SONIC-HEDGEHOG-Ian-Flynn/dp/1799505685/ref=sr_1_1
 261213,9781799505860,Amazon,Batman/Static: Beyond,18.59,https://www.amazon.com/Batman-Static-Beyond-Evan-Narcisse/dp/1799505863/ref=sr_1_1
-261213,9781799505945,Amazon,Batman and Robin: Year One,28.13,https://www.amazon.com/Batman-Robin-Year-Mark-Waid/dp/1799502317/ref=sr_1_1
+261213,9781799505945,Amazon,Batman and Robin: Year One,24.88,https://www.amazon.com/Batman-Robin-Year-Mark-Waid/dp/1799502317/ref=sr_1_1
 261213,9781799506089,Amazon,"Batgirl Vol. 2: Bloodlines (Batgirl Bloodlines, 2)",14.4,https://www.amazon.com/Batgirl-Vol-Bloodlines/dp/1799506088/ref=sr_1_1
 261213,9781799506171,Amazon,Supergirl Vol. 1: Misadventures in Midvale,16.77,https://www.amazon.com/Supergirl-Vol-1-Misadventures-Midvale/dp/1799506177/ref=sr_1_1
 261213,9781799506218,Amazon,Superman: The Kryptonite Spectrum,23.1,https://www.amazon.com/Superman-Kryptonite-Spectrum-Maxwell-Prince/dp/1799506215/ref=sr_1_1
@@ -1446,7 +1446,7 @@ date,isbn,retailer,title,price,url
 261213,9781799507529,Amazon,Absolute Superman Vol. 2: Son of the Demon (Absolute Universe),19.01,https://www.amazon.com/Absolute-Superman-Vol-Son-Demon/dp/1799507521/ref=sr_1_1
 261213,9781799507536,Amazon,Absolute Wonder Woman Vol. 2: As My Mothers Made Me (Absolute Universe),18.49,https://www.amazon.com/Absolute-Wonder-Woman-Vol-Mothers/dp/1799507548/ref=sr_1_1
 261213,9781799507543,Amazon,Absolute Wonder Woman Vol. 2: As My Mothers Made Me (Absolute Universe),18.49,https://www.amazon.com/Absolute-Wonder-Woman-Vol-Mothers/dp/1799507548/ref=sr_1_1
-261213,9781799507642,Amazon,"John Constantine, Hellblazer by Paul Jenkins and Sean Phillips Omnibus",124.41,https://www.amazon.com/Constantine-Hellblazer-Jenkins-Phillips-Omnibus/dp/1799507645/ref=sr_1_1
+261213,9781799507642,Amazon,"John Constantine, Hellblazer by Paul Jenkins and Sean Phillips Omnibus",125.84,https://www.amazon.com/Constantine-Hellblazer-Jenkins-Phillips-Omnibus/dp/1799507645/ref=sr_1_1
 261213,9781799507697,Amazon,The Flash: Rebirth: DC Compact Comics Edition,9.31,https://www.amazon.com/Flash-Rebirth-DC-Compact-Comics/dp/1799507696/ref=sr_1_1
 261213,9781799507703,Amazon,Nightwing: Leaping into the Light: DC Compact Comics Edition,8.99,https://www.amazon.com/Nightwing-Leaping-Light-Compact-Comics/dp/179950770X/ref=sr_1_1
 261213,9781799507710,Amazon,DC Finest: Deadman: How Many Times Can a Guy Die?,24.89,https://www.amazon.com/DC-Finest-Deadman-Many-Times/dp/1799507718/ref=sr_1_1
@@ -1454,39 +1454,39 @@ date,isbn,retailer,title,price,url
 261213,9781799507864,Amazon,Batman: The Dark Knight Returns: DC Compact Comics Edition,8.99,https://www.amazon.com/Batman-Knight-Returns-Compact-Comics/dp/1799507866/ref=sr_1_1
 261213,9781799507932,Amazon,JLA Book Three,29.47,https://www.amazon.com/JLA-Book-Three-Grant-Morrison/dp/1799507939/ref=sr_1_1
 261213,9781799508007,Amazon,Green Arrow By Jeff Lemire and Andrea Sorrentino: The Deluxe Edition (New Edition),34.7,https://www.amazon.com/Green-Arrow-Lemire-Andrea-Sorrentino/dp/1799508005/ref=sr_1_1
-261213,9781799508038,Amazon,Batman: Urban Legends Omnibus Vol. 1,59.76,https://www.amazon.com/Batman-Urban-Legends-Omnibus-Vol/dp/179950803X/ref=sr_1_1
-261213,9781799508045,Amazon,Zatanna by Paul Dini Omnibus,65.5,https://www.amazon.com/Zatanna-Paul-Dini-Omnibus/dp/1799508048/ref=sr_1_1
+261213,9781799508038,Amazon,Batman: Urban Legends Omnibus Vol. 1,63.99,https://www.amazon.com/Batman-Urban-Legends-Omnibus-Vol/dp/179950803X/ref=sr_1_1
+261213,9781799508045,Amazon,Zatanna by Paul Dini Omnibus,65.48,https://www.amazon.com/Zatanna-Paul-Dini-Omnibus/dp/1799508048/ref=sr_1_1
 261213,9781799508076,Amazon,Gotham Central: DC Compact Comics Edition,8.99,https://www.amazon.com/Gotham-Central-DC-Compact-Comics/dp/1799508072/ref=sr_1_1
 261213,9781799508083,Amazon,Green Arrow: Year One: DC Compact Comics Edition,9.99,https://www.amazon.com/Green-Arrow-Year-Compact-Comics/dp/1799508080/ref=sr_1_1
 261213,9781799508113,Amazon,DC Finest: Wonder Woman: Dawn Before Darkness,24.43,https://www.amazon.com/DC-Finest-Wonder-Before-Darkness/dp/1799508110/ref=sr_1_1
 261213,9781799508151,Amazon,Robin: Year One (New Edition),19.99,https://www.amazon.com/Robin-Year-One-Chuck-Dixon/dp/1799508153/ref=sr_1_1
-261213,9781799508168,Amazon,Green Lantern Corps Vol. 2: Lanterns United,15.45,https://www.amazon.com/Green-Lantern-Corps-Vol-Lanterns/dp/1799508161/ref=sr_1_1
+261213,9781799508168,Amazon,Green Lantern Corps Vol. 2: Lanterns United,14.5,https://www.amazon.com/Green-Lantern-Corps-Vol-Lanterns/dp/1799508161/ref=sr_1_1
 261213,9781799508212,Amazon,Batman: Under the Red Hood: DC Compact Comics Edition,9.99,https://www.amazon.com/Batman-Under-Hood-Compact-Comics/dp/1799508218/ref=sr_1_1
-261213,9781799508236,Amazon,Batman: Detective Comics: The New 52 Omnibus Vol. 2,83.22,https://www.amazon.com/Batman-Detective-Comics-Omnibus-Vol/dp/1799508234/ref=sr_1_1
+261213,9781799508236,Amazon,Batman: Detective Comics: The New 52 Omnibus Vol. 2,80.78,https://www.amazon.com/Batman-Detective-Comics-Omnibus-Vol/dp/1799508234/ref=sr_1_1
 261213,9781799508281,Amazon,Superman: Red Son: DC Compact Comics Edition,9.31,https://www.amazon.com/Superman-Red-Son-Compact-Comics/dp/1799508285/ref=sr_1_1
 261213,9781799508298,Amazon,DC Finest: Robin: The Origin of Robin,24.89,https://www.amazon.com/DC-Finest-Robin-Origin/dp/1799508293/ref=sr_1_1
 261213,9781799508342,Amazon,Superman Adventures Compendium Two,33.83,https://www.amazon.com/Superman-Adventures-Compendium-Mark-Millar/dp/179950834X/ref=sr_1_1
-261213,9781799508502,Amazon,Nightwing by Tom Taylor and Bruno Redondo Omnibus Vol. 2,61.07,https://www.amazon.com/Nightwing-Taylor-Bruno-Redondo-Omnibus/dp/1799508501/ref=sr_1_1
-261213,9781799508519,Amazon,Wonder Woman by George Perez Omnibus Vol. 2 (New Edition),53.41,https://www.amazon.com/Wonder-Woman-George-Perez-Omnibus/dp/179950851X/ref=sr_1_1
+261213,9781799508502,Amazon,Nightwing by Tom Taylor and Bruno Redondo Omnibus Vol. 2,52.54,https://www.amazon.com/Nightwing-Taylor-Bruno-Redondo-Omnibus/dp/1799508501/ref=sr_1_1
+261213,9781799508519,Amazon,Wonder Woman by George Perez Omnibus Vol. 2 (New Edition),48.87,https://www.amazon.com/Wonder-Woman-George-Perez-Omnibus/dp/179950851X/ref=sr_1_1
 261213,9781799508557,Amazon,Batgirl of Burnside: DC Compact Comics Edition,8.99,https://www.amazon.com/Batgirl-Burnside-DC-Compact-Comics/dp/1799508552/ref=sr_1_1
 261213,9781799508564,Amazon,Injustice: Gods Among Us: Year One: DC Compact Comics Edition,8.99,https://www.amazon.com/Injustice-Gods-Among-Compact-Comics/dp/1799508560/ref=sr_1_1
 261213,9781799508649,Amazon,Batman/Superman: World's Finest Vol. 9: The Merger,16.69,https://www.amazon.com/Batman-Superman-Worlds-Finest-Merger/dp/1799508641/ref=sr_1_1
 261213,9781799508663,Amazon,Nightwing Vol. 3: The Cirque du Sin,17.99,https://www.amazon.com/Nightwing-Vol-Cirque-Dan-Watters/dp/1799508668/ref=sr_1_1
-261213,9781799508687,Amazon,Poison Ivy Vol. 7: Amuse-bouche (Poison Ivy (2022-)),18.99,https://www.amazon.com/Poison-Ivy-Vol-Amuse-bouche-2022-ebook/dp/B0H621MY2T/ref=sr_1_1
+261213,9781799508687,Amazon,Poison Ivy Vol. 7: Amuse-bouche,19.99,https://www.amazon.com/Poison-Ivy-Vol-7-Amuse-bouche/dp/1799508684/ref=sr_1_1
 261213,9781799508694,Amazon,DC K.O. Superman,17.99,https://www.amazon.com/DC-K-Superman-Joshua-Williamson/dp/1799508692/ref=sr_1_1
-261213,9781799508731,Amazon,The New Titans Omnibus Vol. 1,74.55,https://www.amazon.com/New-Titans-Omnibus-Vol/dp/1799508730/ref=sr_1_1
+261213,9781799508731,Amazon,The New Titans Omnibus Vol. 1,88.78,https://www.amazon.com/New-Titans-Omnibus-Vol/dp/1799508730/ref=sr_1_1
 261213,9781799508755,Amazon,Batwoman Omnibus (2026 Edition),69.99,https://www.amazon.com/Batwoman-Omnibus-2026-Greg-Rucka/dp/1799508757/ref=sr_1_1
 261213,9781799508793,Amazon,Batman & Son: DC Compact Comics Edition,7.48,https://www.amazon.com/Batman-Son-DC-Compact-Comics/dp/179950879X/ref=sr_1_1
 261213,9781799508809,Amazon,Dark Nights: Metal: DC Compact Comics Edition,9.31,https://www.amazon.com/Dark-Nights-Metal-Compact-Comics/dp/1799508803/ref=sr_1_1
 261213,9781799508830,Amazon,DC Finest: Justice League of America: Crisis on Earth-X,24.6,https://www.amazon.com/DC-Finest-Justice-America-Earth-X/dp/1799508838/ref=sr_1_1
-261213,9781799508861,Amazon,Batman by Tom King Book Three,39.49,https://www.amazon.com/Batman-Tom-King-Book-Three/dp/1799508862/ref=sr_1_1
+261213,9781799508861,Amazon,Batman by Tom King Book Three,38.73,https://www.amazon.com/Batman-Tom-King-Book-Three/dp/1799508862/ref=sr_1_1
 261213,9781799508892,Amazon,JSA Vol. 3: Year One,15.3,https://www.amazon.com/JSA-Vol-3-Year-One/dp/1799508897/ref=sr_1_1
 261213,9781799508915,Amazon,Absolute Batman Vol. 3: Devil's Workshop (Absolute Universe),19.99,https://www.amazon.com/Absolute-Batman-Vol-Workshop-Universe/dp/1799508919/ref=sr_1_1
 261213,9781799508960,Amazon,Batgirl Vol. 3: The War of Shadows,17.99,https://www.amazon.com/Batgirl-Vol-3-War-Shadows/dp/179950896X/ref=sr_1_1
-261213,9781799509035,Amazon,Absolute Green Lantern: Rebirth (New Edition),47.51,https://www.amazon.com/Absolute-Green-Lantern-Rebirth-New/dp/1799509036/ref=sr_1_1
-261213,9781799509066,Amazon,Batman: Detective Comics by Ram V Omnibus,121.83,https://www.amazon.com/Batman-Detective-Comics-Ram-Omnibus/dp/1799509060/ref=sr_1_1
-261213,9781799509073,Amazon,Wonder Woman: Rebirth by Greg Rucka Omnibus,52.25,https://www.amazon.com/Wonder-Woman-Rebirth-Rucka-Omnibus/dp/1799509079/ref=sr_1_1
-261213,9781799509097,Amazon,Absolute Power Omnibus,78.34,https://www.amazon.com/Absolute-Power-Omnibus-Mark-Waid/dp/1799509095/ref=sr_1_1
+261213,9781799509035,Amazon,Absolute Green Lantern: Rebirth (New Edition),48.8,https://www.amazon.com/Absolute-Green-Lantern-Rebirth-New/dp/1799509036/ref=sr_1_1
+261213,9781799509066,Amazon,Batman: Detective Comics by Ram V Omnibus,119.79,https://www.amazon.com/Batman-Detective-Comics-Ram-Omnibus/dp/1799509060/ref=sr_1_1
+261213,9781799509073,Amazon,Wonder Woman: Rebirth by Greg Rucka Omnibus,67.18,https://www.amazon.com/Wonder-Woman-Rebirth-Rucka-Omnibus/dp/1799509079/ref=sr_1_1
+261213,9781799509097,Amazon,Absolute Power Omnibus,111.66,https://www.amazon.com/Absolute-Power-Omnibus-Mark-Waid/dp/1799509095/ref=sr_1_1
 261213,9781799509110,Amazon,Fables: No More Happily Ever After: DC Compact Comics Edition,9.99,https://www.amazon.com/Fables-Happily-After-Compact-Comics/dp/1799509117/ref=sr_1_1
 261213,9781799509172,Amazon,Batman by Grant Morrison Book Three,32.83,https://www.amazon.com/Batman-Grant-Morrison-Book-Three/dp/1799509176/ref=sr_1_1
 261213,9781799509295,Amazon,Swamp Thing: The Anatomy Lesson: DC Compact Comics Edition,9.99,https://www.amazon.com/Swamp-Thing-Anatomy-Lesson-Compact/dp/179950929X/ref=sr_1_1
@@ -1494,7 +1494,7 @@ date,isbn,retailer,title,price,url
 261213,9781799509387,Amazon,Green Lantern Vol. 6: With This Ring (Green Lantern (2023-)),12.99,https://www.amazon.com/Green-Lantern-Vol-This-2023-ebook/dp/B0HBGJM9B9/ref=sr_1_1
 261213,9781799509509,Amazon,Harley & Ivy: Life & Crimes,17.99,https://www.amazon.com/Harley-Ivy-Crimes-Erica-Henderson/dp/1799509508/ref=sr_1_1
 261213,9781799510277,Amazon,DC Finest: Hard Traveling Heroes,24.3,https://www.amazon.com/DC-Finest-Hard-Traveling-Heroes/dp/1799510271/ref=sr_1_1
-261213,9781799510291,Amazon,DC Finest: Green Lantern: Setting Up Shop,24.61,https://www.amazon.com/DC-Finest-Green-Lantern-Setting/dp/1799510298/ref=sr_1_1
+261213,9781799510291,Amazon,DC Finest: Green Lantern: Setting Up Shop,24.29,https://www.amazon.com/DC-Finest-Green-Lantern-Setting/dp/1799510298/ref=sr_1_1
 261213,9781799510307,Amazon,DC Finest: Batman: The Demon Lives Again!,25.99,https://www.amazon.com/DC-Finest-Batman-Demon-Lives/dp/1799510301/ref=sr_1_1
 261213,9781799510857,Amazon,DC K.O.,19.36,https://www.amazon.com/DC-K-Scott-Snyder/dp/1799510840/ref=sr_1_1
 261213,9781799510888,Amazon,Absolute Martian Manhunter Vol. 2: The Agency (Absolute Universe),17.99,https://www.amazon.com/Absolute-Martian-Manhunter-Vol-Universe/dp/1799510883/ref=sr_1_1
@@ -1732,7 +1732,7 @@ date,isbn,retailer,title,price,url
 261213,9781534322042,In Stock Trades,,,
 261213,9781534323285,In Stock Trades,,,
 261213,9781534323865,In Stock Trades,Its Lonely at the Centre of the Earth TP (MR),8.05,https://www.instocktrades.com/products/aug237900/its-lonely-at-the-centre-of-the-earth-tp-(mr)
-261213,9781534324749,In Stock Trades,,,
+261213,9781534324749,In Stock Trades,Do A Powerbomb TP,15.49,https://www.instocktrades.com/products/dec220145/do-a-powerbomb-tp
 261213,9781534324770,In Stock Trades,Radiant Black TP Vol 04 A Massive-Verse Book Mv,6.79,https://www.instocktrades.com/products/may237446d/radiant-black-tp-vol-04-a-massive-verse-book-mv
 261213,9781534325197,In Stock Trades,Clementine GN Book 02,9.29,https://www.instocktrades.com/products/may230179/clementine-gn-book-02
 261213,9781534325937,In Stock Trades,,,
